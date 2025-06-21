@@ -1,0 +1,30 @@
+||| c:/AI-Forex-Trader/config/github_config.json |||
+{
+    "github": {
+        "api_token": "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",
+        "repository": "bito-connection",
+        "owner": "MJOUDA-Crypto",
+        "branch": "main",
+        "api_base_url": "https://api.github.com",
+        "timeout": 30,
+        "headers": {
+            "Accept": "application/vnd.github.v3+json"
+        }
+    },
+    "paths": {
+        "models": "models/",
+        "data": "data/",
+        "logs": "logs/"
+    },
+    "sync": {
+        "auto_push": false,
+        "auto_pull": false,
+        "sync_interval": 3600,
+        "file_patterns": [
+            "*.py",
+            "*.json",
+            "*.csv",
+            "*.parquet"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+﻿2025-06-21 02:23:13Z - Moved AI Telegram Test EA.ex5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved AI Telegram Test EA.mq5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved BB Forex Golden Advance Strategy pro v1.ex5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved BB Forex Golden Advance Strategy pro v1.mq5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved BBGoldenAdvanceSelfTuner.ex5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved BBGoldenAdvanceSelfTuner.mq5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved Oil v1.ex5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved Oil v1.mq5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved Oil V2.ex5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved Oil V2.mq5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved test.ex5 to C:\AI-Forex-Trader\resources\unknown
+2025-06-21 02:23:13Z - Moved test.mq5 to C:\AI-Forex-Trader\resources\unknown

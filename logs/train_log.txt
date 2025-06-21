@@ -1,0 +1,23 @@
+2025-06-20 13:03:29,789 - Loading dataset from parquet
+2025-06-20 13:03:30,567 - Model Accuracy: 1.0000
+2025-06-20 13:03:30,572 - Model training complete and saved.
+2025-06-20 15:02:16,023 - Loading dataset from parquet
+2025-06-20 15:02:49,857 - Best model (random_forest) accuracy=0.8193, sharpe=0.83
+2025-06-20 15:02:49,862 - Help request triggered due to low performance.
+2025-06-20 15:03:10,239 - SHAP feature importance saved.
+2025-06-20 16:04:48,195 - Loading dataset from parquet
+2025-06-20 16:05:29,952 - Best model (random_forest) accuracy=0.8095, sharpe=0.79
+2025-06-20 16:05:29,956 - Help request triggered due to low performance.
+2025-06-20 16:05:44,231 - Loading dataset from parquet
+2025-06-20 16:05:54,968 - SHAP feature importance saved.
+2025-06-20 16:06:23,768 - Best model (random_forest) accuracy=0.8095, sharpe=0.79
+2025-06-20 16:06:23,771 - Help request triggered due to low performance.
+2025-06-20 16:06:47,794 - SHAP feature importance saved.
+2025-06-20 16:09:26,312 - Loading dataset from parquet
+2025-06-20 16:10:01,108 - Best model (random_forest) accuracy=0.8095, sharpe=0.79
+2025-06-20 16:10:01,113 - Help request triggered due to low performance.
+2025-06-20 16:10:21,554 - SHAP feature importance saved.
+2025-06-20 17:03:42,199 - Loading dataset from parquet
+2025-06-20 17:04:23,938 - Best model (random_forest) accuracy=0.8190, sharpe=0.83
+2025-06-20 17:04:23,942 - Help request triggered due to low performance.
+2025-06-20 17:04:52,753 - SHAP feature importance saved.

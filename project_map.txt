@@ -1,0 +1,111 @@
+﻿- deploy_bbforex_ai.ps1
+- deploy_log.txt
+- generate_project_map.ps1
+- main.py
+- New Text Document.txt
+- project_map.txt
++ [Folder] .vscode
+    - settings.json
++ [Folder] analysis
++ [Folder] aws
+    + [Folder] configs
+        - airflow_config.yaml
+    + [Folder] scripts
++ [Folder] catboost_info
+    - catboost_training.json
+    + [Folder] learn
+    + [Folder] tmp
++ [Folder] config
+    - mode.json
+    - test_config.json
++ [Folder] data
+    - analyze_lessons_log.py
+    - M15_EURUSD.csv
+    - mt5_feature_engineering.py
+    + [Folder] features
+        - EURUSD_features.csv
+    + [Folder] raw
+        - EURUSD_M1.csv
+        - EURUSD_raw.csv
+        - README.txt
+    + [Folder] signals
++ [Folder] deploy
++ [Folder] docs
++ [Folder] EA
+    - BBGoldenAdvanceSelfTuner.ex5
+    - BBGoldenAdvanceSelfTuner.mq5
+    - Main.mq5
+    + [Folder] Includes
+    + [Folder] lib
+    + [Folder] Scripts
++ [Folder] logs
+    - help_request.json
+    - latest_signal.json
+    - misclassifications.csv
+    - model_summary.json
+    - strategy_trades.csv
+    - train_log.txt
+    - training_log.txt
++ [Folder] model
+    - best_model_random_forest_20250620_150249.pkl
+    - best_model_random_forest_20250620_160529.pkl
+    - best_model_random_forest_20250620_160623.pkl
+    - best_model_random_forest_20250620_161000.pkl
+    - best_model_random_forest_20250620_170423.pkl
+    - xgb_direction_model.pkl
+    - xgb_direction_model_backup.pkl
++ [Folder] models
+    - backtest_model.py
+    - EURUSD.onnx
+    - EURUSD_model.onnx
+    - mt5_realtime_inference.py
+    - New Text Document.txt
+    - run_pipeline.py
+    - train_model.py
+    + [Folder] exports
+    + [Folder] onnx
++ [Folder] notebooks
++ [Folder] python
+    + [Folder] scripts
+        - feature_engineering.py
+        - fetch_mt5_data.py
+        - predict_api.py
+        - test_pipeline.py
+        - train_xgboost.py
+        + [Folder] __pycache__
+    + [Folder] utils
++ [Folder] resources
+    - deploy_log.txt
+    - project_map.txt
+    + [Folder] unknown
+        - .keep
+        - AI Telegram Test EA.ex5
+        - AI Telegram Test EA.mq5
+        - BB Forex Golden Advance Strategy pro v1.ex5
+        - BB Forex Golden Advance Strategy pro v1.mq5
+        - BBGoldenAdvanceSelfTuner.ex5
+        - BBGoldenAdvanceSelfTuner.mq5
+        - deploy_ea.ps1
+        - deploy_ea_launcher.bat
+        - EURUSD_model.xgb
+        - events.out.tfevents
+        - generate_project_map.ps1
+        - learn_error.tsv
+        - M15_EURUSD.parquet
+        - M15_EURUSD_2024-01-01_to_2024-12-31.parquet
+        - Oil v1.ex5
+        - Oil v1.mq5
+        - Oil V2.ex5
+        - Oil V2.mq5
+        - pred_vs_actual.png
+        - predict_api.cpython-313.pyc
+        - run_feature_clean.ps1
+        - run_train_clean.ps1
+        - shap_summary.png
+        - SignalFetcher.mqh
+        - test.ex5
+        - test.mq5
+        - time_left.tsv
+        - TradeManager.mqh
++ [Folder] signals
+    - EURUSD_signal.txt

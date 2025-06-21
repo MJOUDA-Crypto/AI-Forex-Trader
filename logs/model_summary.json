@@ -1,0 +1,27 @@
+{
+  "xgboost": {
+    "accuracy": 0.734,
+    "sharpe_ratio": 0.53
+  },
+  "random_forest": {
+    "accuracy": 0.819,
+    "sharpe_ratio": 0.83
+  },
+  "lightgbm": {
+    "accuracy": 0.7044,
+    "sharpe_ratio": 0.45
+  },
+  "logistic_regression": {
+    "accuracy": 0.5182,
+    "sharpe_ratio": 0.04
+  },
+  "catboost": {
+    "accuracy": 0.7212,
+    "sharpe_ratio": 0.49
+  },
+  "ensemble": {
+    "accuracy": 0.7859,
+    "sharpe_ratio": 0.7
+  },
+  "best_model": "random_forest"
+}

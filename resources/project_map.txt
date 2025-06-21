@@ -1,0 +1,106 @@
+﻿2025-06-19 23:08  :\AI-Forex-Trader\.vscode
+2025-06-21 01:38  :\AI-Forex-Trader\analysis
+2025-06-19 21:03  :\AI-Forex-Trader\aws
+2025-06-20 15:02  :\AI-Forex-Trader\catboost_info
+2025-06-20 15:55  :\AI-Forex-Trader\config
+2025-06-21 00:45  :\AI-Forex-Trader\data
+2025-06-19 21:46  :\AI-Forex-Trader\deploy
+2025-06-19 21:03  :\AI-Forex-Trader\docs
+2025-06-21 02:07  :\AI-Forex-Trader\EA
+2025-06-20 15:03  :\AI-Forex-Trader\logs
+2025-06-20 17:04  :\AI-Forex-Trader\model
+2025-06-20 15:35  :\AI-Forex-Trader\models
+2025-06-19 21:03  :\AI-Forex-Trader\notebooks
+2025-06-19 21:03  :\AI-Forex-Trader\python
+2025-06-21 02:17  :\AI-Forex-Trader\resources
+2025-06-19 20:32  :\AI-Forex-Trader\signals
+2025-06-21 02:09  :\AI-Forex-Trader\deploy_bbforex_ai.ps1
+2025-06-19 20:34  :\AI-Forex-Trader\deploy_ea.ps1
+2025-06-19 20:42  :\AI-Forex-Trader\deploy_ea_launcher.bat
+2025-06-21 02:18  :\AI-Forex-Trader\generate_project_map.ps1
+2025-06-20 16:09  :\AI-Forex-Trader\main.py
+2025-06-21 02:13  :\AI-Forex-Trader\New Text Document.txt
+2025-06-19 23:08  :\AI-Forex-Trader\.vscode\settings.json
+2025-06-19 21:03  :\AI-Forex-Trader\aws\configs
+2025-06-19 21:03  :\AI-Forex-Trader\aws\scripts
+2025-06-19 21:03  :\AI-Forex-Trader\aws\configs\airflow_config.yaml
+2025-06-20 15:02  :\AI-Forex-Trader\catboost_info\learn
+2025-06-20 17:04  :\AI-Forex-Trader\catboost_info\tmp
+2025-06-20 17:04  :\AI-Forex-Trader\catboost_info\catboost_training.json
+2025-06-20 17:04  :\AI-Forex-Trader\catboost_info\learn_error.tsv
+2025-06-20 17:04  :\AI-Forex-Trader\catboost_info\time_left.tsv
+2025-06-20 17:04  :\AI-Forex-Trader\catboost_info\learn\events.out.tfevents
+2025-06-20 16:05  :\AI-Forex-Trader\config\mode.json
+2025-06-20 15:55  :\AI-Forex-Trader\config\test_config.json
+2025-06-19 21:24  :\AI-Forex-Trader\data\features
+2025-06-19 22:18  :\AI-Forex-Trader\data\raw
+2025-06-19 21:03  :\AI-Forex-Trader\data\signals
+2025-06-21 01:13  :\AI-Forex-Trader\data\analyze_lessons_log.py
+2025-06-20 12:53  :\AI-Forex-Trader\data\M15_EURUSD.csv
+2025-06-20 17:03  :\AI-Forex-Trader\data\M15_EURUSD.parquet
+2025-06-20 16:05  :\AI-Forex-Trader\data\M15_EURUSD_2024-01-01_to_2024-12-31.parquet
+2025-06-20 14:40  :\AI-Forex-Trader\data\mt5_feature_engineering.py
+2025-06-19 23:07  :\AI-Forex-Trader\data\features\EURUSD_features.csv
+2025-06-19 21:50  :\AI-Forex-Trader\data\raw\EURUSD_M1.csv
+2025-06-19 23:07  :\AI-Forex-Trader\data\raw\EURUSD_raw.csv
+2025-06-19 21:03  :\AI-Forex-Trader\data\raw\README.txt
+2025-06-19 21:46  :\AI-Forex-Trader\deploy\run_feature_clean.ps1
+2025-06-19 21:46  :\AI-Forex-Trader\deploy\run_train_clean.ps1
+2025-06-21 02:07  :\AI-Forex-Trader\EA\Includes
+2025-06-19 20:47  :\AI-Forex-Trader\EA\lib
+2025-06-21 02:07  :\AI-Forex-Trader\EA\Scripts
+2025-06-21 01:09  :\AI-Forex-Trader\EA\BBGoldenAdvanceSelfTuner.ex5
+2025-06-21 01:09  :\AI-Forex-Trader\EA\BBGoldenAdvanceSelfTuner.mq5
+2025-06-19 20:50  :\AI-Forex-Trader\EA\Main.mq5
+2025-06-19 20:50  :\AI-Forex-Trader\EA\lib\SignalFetcher.mqh
+2025-06-19 20:32  :\AI-Forex-Trader\EA\lib\TradeManager.mqh
+2025-06-20 17:04  :\AI-Forex-Trader\logs\help_request.json
+2025-06-20 17:05  :\AI-Forex-Trader\logs\latest_signal.json
+2025-06-20 17:04  :\AI-Forex-Trader\logs\misclassifications.csv
+2025-06-20 17:04  :\AI-Forex-Trader\logs\model_summary.json
+2025-06-20 17:04  :\AI-Forex-Trader\logs\pred_vs_actual.png
+2025-06-20 17:04  :\AI-Forex-Trader\logs\shap_summary.png
+2025-06-20 17:05  :\AI-Forex-Trader\logs\strategy_trades.csv
+2025-06-20 14:15  :\AI-Forex-Trader\logs\training_log.txt
+2025-06-20 17:04  :\AI-Forex-Trader\logs\train_log.txt
+2025-06-20 15:02  :\AI-Forex-Trader\model\best_model_random_forest_20250620_150249.pkl
+2025-06-20 16:05  :\AI-Forex-Trader\model\best_model_random_forest_20250620_160529.pkl
+2025-06-20 16:06  :\AI-Forex-Trader\model\best_model_random_forest_20250620_160623.pkl
+2025-06-20 16:10  :\AI-Forex-Trader\model\best_model_random_forest_20250620_161000.pkl
+2025-06-20 17:04  :\AI-Forex-Trader\model\best_model_random_forest_20250620_170423.pkl
+2025-06-20 14:15  :\AI-Forex-Trader\model\xgb_direction_model.pkl
+2025-06-20 14:14  :\AI-Forex-Trader\model\xgb_direction_model_backup.pkl
+2025-06-19 21:03  :\AI-Forex-Trader\models\exports
+2025-06-19 21:03  :\AI-Forex-Trader\models\onnx
+2025-06-20 15:05  :\AI-Forex-Trader\models\backtest_model.py
+2025-06-19 20:50  :\AI-Forex-Trader\models\EURUSD.onnx
+2025-06-19 22:37  :\AI-Forex-Trader\models\EURUSD_model.onnx
+2025-06-19 22:37  :\AI-Forex-Trader\models\EURUSD_model.xgb
+2025-06-20 15:07  :\AI-Forex-Trader\models\mt5_realtime_inference.py
+2025-06-20 12:58  :\AI-Forex-Trader\models\New Text Document.txt
+2025-06-20 16:04  :\AI-Forex-Trader\models\run_pipeline.py
+2025-06-20 14:56  :\AI-Forex-Trader\models\train_model.py
+2025-06-19 21:03  :\AI-Forex-Trader\models\onnx\.keep
+2025-06-19 23:13  :\AI-Forex-Trader\python\scripts
+2025-06-19 21:03  :\AI-Forex-Trader\python\utils
+2025-06-19 23:13  :\AI-Forex-Trader\python\scripts\__pycache__
+2025-06-19 22:26  :\AI-Forex-Trader\python\scripts\feature_engineering.py
+2025-06-19 22:34  :\AI-Forex-Trader\python\scripts\fetch_mt5_data.py
+2025-06-19 23:03  :\AI-Forex-Trader\python\scripts\predict_api.py
+2025-06-19 23:00  :\AI-Forex-Trader\python\scripts\test_pipeline.py
+2025-06-19 22:37  :\AI-Forex-Trader\python\scripts\train_xgboost.py
+2025-06-19 23:13  :\AI-Forex-Trader\python\scripts\__pycache__\predict_api.cpython-313.pyc
+2025-06-21 02:02  :\AI-Forex-Trader\resources\unknown
+2025-06-21 02:14  :\AI-Forex-Trader\resources\deploy_log.txt
+2025-06-21 02:19  :\AI-Forex-Trader\resources\project_map.txt
+2025-06-20 23:19  :\AI-Forex-Trader\resources\unknown\AI Telegram Test EA.ex5
+2025-06-20 23:19  :\AI-Forex-Trader\resources\unknown\AI Telegram Test EA.mq5
+2025-06-20 16:30  :\AI-Forex-Trader\resources\unknown\BB Forex Golden Advance Strategy pro v1.ex5
+2025-06-20 06:30  :\AI-Forex-Trader\resources\unknown\BB Forex Golden Advance Strategy pro v1.mq5
+2025-06-19 15:09  :\AI-Forex-Trader\resources\unknown\Oil v1.ex5
+2025-06-19 14:40  :\AI-Forex-Trader\resources\unknown\Oil v1.mq5
+2025-06-19 20:08  :\AI-Forex-Trader\resources\unknown\Oil V2.ex5
+2025-06-19 20:08  :\AI-Forex-Trader\resources\unknown\Oil V2.mq5
+2025-06-21 01:09  :\AI-Forex-Trader\resources\unknown\test.ex5
+2025-06-21 01:09  :\AI-Forex-Trader\resources\unknown\test.mq5
+2025-06-19 20:50  :\AI-Forex-Trader\signals\EURUSD_signal.txt

@@ -1,0 +1,11 @@
+{
+  "issue": "Performance degradation detected.",
+  "accuracy": 0.819,
+  "sharpe_ratio": 0.83,
+  "recommendation": "Consider reviewing recent data or retraining with more samples.",
+  "next_steps": [
+    "1. Check MT5 connection and data freshness",
+    "2. Expand dataset size or time range",
+    "3. Run SHAP to understand model feature drift"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Training",
+      "type": "shell",
+      "command": "python models/train_model.py",
+      "group": "build"
+    },
+    {
+      "label": "Run Feature Pipeline",
+      "type": "shell",
+      "command": "python python/scripts/feature_engineering.py",
+      "group": "build"
+    },
+    {
+      "label": "Deploy EA",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File deploy_bbforex_ai.ps1",
+      "group": "build"
+    }
+  ]
+}

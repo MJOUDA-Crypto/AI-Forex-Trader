@@ -1,0 +1,17 @@
+{
+    "python.analysis.typeCheckingMode": "strict",
+    "bitoAI.codeCompletion.enableAutoCompletion": false,
+    "bitoAI.codeCompletion.enableCommentToCode": true,
+    "editor.defaultFormatter": "Bito.Bito",
+    "editor.formatOnSave": true,
+    "files.autoSave": "onWindowChange",
+    "accessibility.signalOptions.debouncePositionChanges": true,
+    "testing.alwaysRevealTestOnStateChange": true,
+    "githubPullRequests.experimental.chat": true,
+    "githubPullRequests.experimental.useQuickChat": true,
+    "githubPullRequests.notifications": "pullRequests",
+    "githubPullRequests.experimental.notificationsMarkPullRequests": "markAsDone",
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    }
+}
